@@ -1,0 +1,142 @@
+/* cart.css */
+
+.cart-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  animation: fadeInUp 0.8s ease;
+}
+
+.cart-heading {
+  font-size: 2.7rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.cart-empty-msg {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+}
+
+.cart-items-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item-card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.4s ease;
+}
+
+.cart-item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-name {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #222;
+}
+
+.cart-item-detail {
+  font-size: 0.95rem;
+  color: #777;
+}
+
+.cart-item-price {
+  font-size: 1.2rem;
+  color: #444;
+  margin-top: 8px;
+}
+
+.cart-item-counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-item-counter button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cart-item-counter button:hover {
+  transform: scale(1.1);
+}
+
+.cart-item-counter span {
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-width: 24px;
+  text-align: center;
+}
+
+.cart-divider {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.cart-total-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cart-total {
+  font-size: 1.6rem;
+  color: #222;
+}
+
+.cart-checkout-btn {
+  background-color: #ff3b3f;
+  color: white;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.cart-checkout-btn:hover {
+  background-color: #ff5c61;
+  transform: translateY(-2px);
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

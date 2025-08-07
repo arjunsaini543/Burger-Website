@@ -1,0 +1,119 @@
+.menu-text {
+  text-align: center;
+  margin-top: 5rem;
+  color: black;
+}
+.menu-text h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 650;
+  color: orange;
+}
+.menu-text h6 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  line-height: 25px;
+}
+.menu-upr-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  text-align: center;
+  border-radius: 1rem;
+}
+.menu-content {
+  margin-top: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.28);
+  will-change: transform;
+  transition: transform 0.3s ease-in-out;
+}
+
+.menu-content:hover {
+  transform: scale(1.03);
+}
+.menu-content img {
+  will-change: transform;
+  transition: transform 0.3s ease-in-out;
+}
+.menu-content img:hover {
+  transform: scale(1.05);
+}
+.menu-content h6 {
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 650;
+  will-change: transform;
+}
+.menu-content p {
+  color: black;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  will-change: transform;
+}
+.menu-content h5 {
+  color: green;
+  will-change: transform;
+}
+.menu-content h5 button {
+  display: inline;
+}
+.cart-btn {
+  background-color: orange;
+  color: white;
+  font-size: 1.2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 550;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 7px 15px;
+  margin-left: 10px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease-in-out;
+  will-change: transform;
+}
+.cart-btn:hover {
+  transform: scale(1.05);
+  background-color: green;
+}
+.star {
+  color: gold;
+  font-size: 1.4rem;
+}
+.text {
+  text-align: left;
+  padding-left: 1rem;
+}
+
+@media (max-width: 767px) {
+  /* .menu-upr-div {
+  } */
+}
+
+/* ads image */
+.ads-cont {
+  padding: 1rem;
+  margin-top: 4rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ad-1 {
+  background: url("./public/menu/ads-1.jpg") center center;
+  background-size: cover;
+  width: 500px;
+  height: 300px;
+  text-align: end;
+  padding-top: 4rem;
+  padding-right: 2rem;
+}
+.ad-2 {
+  background: url("./public/menu/ads-2.jpg");
+  background-size: cover;
+  width: 500px;
+  height: 300px;
+  text-align: end;
+  padding-top: 4rem;
+  padding-right: 2rem;
+}
