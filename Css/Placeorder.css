@@ -1,0 +1,80 @@
+.place-order-section {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  animation: fadeInUp 0.4s ease;
+}
+
+.place-order-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.place-order-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.place-order-form label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.place-order-form input,
+.place-order-form textarea,
+.place-order-form select {
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s ease;
+}
+
+.place-order-form input:focus,
+.place-order-form textarea:focus,
+.place-order-form select:focus {
+  border-color: #4cafef;
+  outline: none;
+}
+
+.submit-order-btn {
+  background: linear-gradient(90deg, #4cafef, #2c9df4);
+  color: white;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.submit-order-btn:hover {
+  background: linear-gradient(90deg, #2c9df4, #4cafef);
+}
+
+.order-msg {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.empty-cart {
+  text-align: center;
+  color: #777;
+  font-size: 1.1rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

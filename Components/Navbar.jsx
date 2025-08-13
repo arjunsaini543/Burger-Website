@@ -1,27 +1,14 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Login from "./Login";
 import { Link } from "react-router-dom";
 
 const Navbar = () => {
-  const [sticky, setsticky] = useState(false);
   const [open, setopen] = useState(false);
-  useEffect(() => {
-    const handlescroll = () => {
-      setsticky(window.scrollY > 300);
-    };
-    window.addEventListener("scroll", handlescroll);
-    return () => {
-      window.removeEventListener("scroll", handlescroll);
-    };
-  });
+
   return (
     <>
       {open && <Login setopen={setopen} />}
-      <nav
-        className={`navbar navbar-expand-lg ${
-          sticky ? "bg-white text-black" : "bg-transparent text-black"
-        }`}
-      >
+      <nav className="navbar navbar-expand-lg">
         <div className="container-fluid">
           <Link className="navbar-brand" to="/home">
             <img className="nav-img" src="./Public/logo/logo.png" alt="" />
@@ -44,24 +31,19 @@ const Navbar = () => {
               </Link>
 
               <li className="nav-item">
-                <a className="nav-link " aria-current="page" href="#">
+                <Link className="nav-link" to="/aboutPage">
                   About
-                </a>
+                </Link>
               </li>
               <li className="nav-item">
-                <a className="nav-link " aria-current="page" href="#">
+                <Link className="nav-link " to="/menu">
                   Our Menu
-                </a>
+                </Link>
               </li>
               <li className="nav-item">
-                <a className="nav-link " aria-current="page" href="#">
-                  Shop
-                </a>
-              </li>
-              <li className="nav-item">
-                <a className="nav-link" href="#">
-                  Contact
-                </a>
+                <Link className="nav-link " to="/Contact">
+                  Contact us
+                </Link>
               </li>
               <div className="nav-link ">
                 <Link to="/cart">

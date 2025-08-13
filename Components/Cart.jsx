@@ -1,5 +1,5 @@
 import "../Css/cart.css";
-import { useOutletContext } from "react-router-dom";
+import { Link, useOutletContext } from "react-router-dom";
 import menu_items from "../public/menu.js";
 
 const Cart = () => {
@@ -48,7 +48,9 @@ const Cart = () => {
               <h4 className="cart-total">
                 Total: ${gettotalprice().toFixed(2)}
               </h4>
-              <button className="cart-checkout-btn">Checkout Now</button>
+              <Link to="/checkout">
+                <button className="cart-checkout-btn">Checkout Now</button>
+              </Link>
             </div>
           </>
         )}
