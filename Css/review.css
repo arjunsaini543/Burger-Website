@@ -89,7 +89,7 @@
 }
 /* parralax */
 .parallax-section {
-  background-image: url("./public/parallax/bg.jpg");
+  background-image: url("../src/assets/bg.jpg");
   height: 500px;
   background-attachment: fixed; /* This creates the parallax */
   background-position: center;

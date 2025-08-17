@@ -8,7 +8,7 @@ const Review = () => {
           <div className="review-img-div">
             <img
               className="review-img"
-              src="./public/promotion/pro.png"
+              src="../src/assets/pro.png"
               alt="Burger Promotion"
             />
           </div>

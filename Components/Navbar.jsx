@@ -11,7 +11,7 @@ const Navbar = () => {
       <nav className="navbar navbar-expand-lg">
         <div className="container-fluid">
           <Link className="navbar-brand" to="/home">
-            <img className="nav-img" src="./Public/logo/logo.png" alt="" />
+            <img className="nav-img" src="../src/assets/logo.png" alt="" />
           </Link>
           <button
             className="navbar-toggler"

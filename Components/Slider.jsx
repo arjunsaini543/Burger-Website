@@ -18,7 +18,7 @@ const Slider = () => {
       >
         <SwiperSlide>
           <div className="slide-content">
-            <img src="./public/blog/review-author-1.jpg" alt="" />
+            <img src="../src/assets/review-author-1.jpg" alt="" />
             <div className="slide-text">
               <h1>Max steel</h1>
               <p>
@@ -34,7 +34,7 @@ const Slider = () => {
 
         <SwiperSlide>
           <div className="slide-content">
-            <img src="./public/blog/review-author-2.jpg" alt="" />
+            <img src="../src/assets/review-author-2.jpg" alt="" />
             <div className="slide-text">
               <h1>Lucy</h1>
               <p>
@@ -50,7 +50,7 @@ const Slider = () => {
 
         <SwiperSlide>
           <div className="slide-content">
-            <img src="./public/blog/review-author-3.jpg" alt="" />
+            <img src="../src/assets/review-author-3.jpg" alt="" />
             <div className="slide-text">
               <h1>Davidson</h1>
               <p>
@@ -66,7 +66,7 @@ const Slider = () => {
 
         <SwiperSlide>
           <div className="slide-content">
-            <img src="./public/blog/review-author-5.jpg" alt="" />
+            <img src="../src/assets/review-author-5.jpg" alt="" />
             <div className="slide-text">
               <h1>Elisa</h1>
               <p>

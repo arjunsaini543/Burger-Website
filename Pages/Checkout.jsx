@@ -1,6 +1,6 @@
 import "../Css/checkout.css";
 import { useOutletContext, Link } from "react-router-dom";
-import menu_items from "../public/menu.js";
+import menu_items from "../src/assets/menu.js";
 
 const Checkout = () => {
   const { itemcount, handleAdd, handleRemove } = useOutletContext();

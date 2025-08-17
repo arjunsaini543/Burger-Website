@@ -1,7 +1,7 @@
 .contact-contner {
   margin-top: 1rem;
   height: 100vh;
-  background: url("./public/footer/banner-1.jpg") no-repeat center center;
+  background: url("../src/assets/banner-1.jpg") no-repeat center center;
   background-size: cover;
   display: flex;
   justify-content: center;

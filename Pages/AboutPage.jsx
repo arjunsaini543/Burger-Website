@@ -17,11 +17,7 @@ const AboutPage = () => {
         </div>
 
         <div className="container about-image-div">
-          <img
-            className="about-img"
-            src="./public/about/about-img.jpg"
-            alt=""
-          />
+          <img className="about-img" src="../src/assets/about-img.jpg" alt="" />
         </div>
       </section>
       {/* ADS */}
@@ -50,17 +46,17 @@ const AboutPage = () => {
             </h6>
             <img
               style={{ width: "300px", padding: "1rem" }}
-              src="./public/shop/appstore.png"
+              src="../src/assets/appstore.png"
               alt=""
             />
             <img
               style={{ width: "300px", padding: "1rem" }}
-              src="./public/shop/googleplay.png"
+              src="../src/assets/googleplay.png"
               alt=""
             />
           </div>
           <div className="shop-image">
-            <img className="e-shop-img" src="./public/shop/e-shop.png" alt="" />
+            <img className="e-shop-img" src="../src/assets/e-shop.png" alt="" />
           </div>
         </div>
       </div>

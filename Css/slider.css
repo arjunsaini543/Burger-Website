@@ -1,6 +1,6 @@
 .slider-section {
   padding: 2rem;
-  background: url("./public/blog/reviews.jpg") no-repeat center center;
+  background: url("../src/assets/reviews.jpg") no-repeat center center;
   background-size: cover;
   height: 85vh;
 }

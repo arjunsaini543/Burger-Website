@@ -1,11 +1,11 @@
-import img_1 from "../public/burger-11.jpg";
-import img_2 from "../public/burger-12.jpg";
-import img_3 from "../public/burger-13.jpg";
-import img_4 from "../public/burger-14.jpg";
-import img_5 from "../public/burger-15.jpg";
-import img_6 from "../public/burger-16.jpg";
-import img_7 from "../public/burger-17.jpg";
-import img_8 from "../public/burger-18.jpg";
+import img_1 from "../assets/burger-11.jpg";
+import img_2 from "../assets/burger-12.jpg";
+import img_3 from "../assets/burger-13.jpg";
+import img_4 from "../assets/burger-14.jpg";
+import img_5 from "../assets/burger-15.jpg";
+import img_6 from "../assets/burger-16.jpg";
+import img_7 from "../assets/burger-17.jpg";
+import img_8 from "../assets/burger-18.jpg";
 
 const menu_items = [
   {

@@ -1,6 +1,6 @@
 import { useOutletContext } from "react-router-dom";
 import "../Css/menu.Css";
-import menu_items from "../public/menu.js";
+import menu_items from "../src/assets/menu.js";
 const OurMenu = () => {
   const { itemcount, handleAdd, handleRemove } = useOutletContext(); // ✅ CALL the hook
 

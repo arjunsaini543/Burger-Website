@@ -100,7 +100,7 @@
   gap: 10px;
 }
 .ad-1 {
-  background: url("./public/menu/ads-1.jpg") center center;
+  background: url("../src/assets/ads-1.jpg") center center;
   background-size: cover;
   width: 500px;
   height: 300px;
@@ -109,7 +109,7 @@
   padding-right: 2rem;
 }
 .ad-2 {
-  background: url("./public/menu/ads-2.jpg");
+  background: url("../src/assets/ads-2.jpg");
   background-size: cover;
   width: 500px;
   height: 300px;

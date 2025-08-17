@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "../Css/PlaceOrder.css";
 import { useNavigate, useOutletContext } from "react-router-dom";
-import menu_items from "../public/menu.js";
+import menu_items from "../src/assets/menu.js";
 
 const PlaceOrder = () => {
   const { itemcount } = useOutletContext();

@@ -11,7 +11,7 @@ const Hero = () => {
               <img
                 className="hero-image"
                 style={{ width: "450px" }}
-                src="./public/hero/hero-2.png"
+                src="../src/assets/hero-2.png"
                 alt=""
               />
             </div>

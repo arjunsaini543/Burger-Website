@@ -6,13 +6,13 @@ const Marque = () => {
     <div className="marquee-container">
       <Marquee speed={60} gradient={true}>
         <div className="marquee-item">
-          <img src="./public/brands/brand-11.png" alt="brand" />
+          <img src="../src/assets/brands/brand-11.png" alt="brand" />
         </div>
         <div className="marquee-item">
-          <img src="./public/brands/brand-12.png" alt="brand" />
+          <img src="../src/assets/brands/brand-12.png" alt="brand" />
         </div>
         <div className="marquee-item">
-          <img src="./public/brands/brand-13.png" alt="brand" />
+          <img src="../src/assets/brands/brand-13.png" alt="brand" />
         </div>
       </Marquee>
     </div>

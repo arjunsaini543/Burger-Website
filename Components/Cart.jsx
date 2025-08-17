@@ -1,6 +1,6 @@
 import "../Css/cart.css";
 import { Link, useOutletContext } from "react-router-dom";
-import menu_items from "../public/menu.js";
+import menu_items from "../src/assets/menu.js";
 
 const Cart = () => {
   const { itemcount, handleAdd, handleRemove } = useOutletContext();
