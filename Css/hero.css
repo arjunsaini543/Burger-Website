@@ -10,6 +10,10 @@
   background-size: cover;
 }
 .hero-image {
+  /* width: 100%; */
+  max-width: 450px;
+  background-size: cover;
+  position: relative;
   animation: fadeinup 13s infinite ease-in-out;
 }
 @keyframes fadeinup {
@@ -47,14 +51,12 @@
   text-align: center;
   color: white;
 }
-
 .hero-text-div h1 {
   font-size: 4rem;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-weight: 700;
   margin-bottom: 1rem;
 }
-
 .hero-text-div h6 {
   font-size: 1rem;
   font-weight: 500;
@@ -77,30 +79,58 @@
   cursor: pointer;
   will-change: transform;
 }
-
 .hero-btn:hover {
   background-color: yellow;
   transform: scale(1.05);
 }
 
 /* ✅ Responsive Design */
+
+/* 📱 Mobile (up to 767px) */
 @media (max-width: 767px) {
   .hero-img {
-    height: 140vh;
+    height: 85vh; /* smaller than before to fit mobile better */
   }
   .hero-upr-container {
-    text-align: center;
-    margin-top: 2rem;
     grid-template-columns: 1fr;
-    padding: 0.5rem;
+    padding: 1rem;
+    margin-top: 3rem;
+    text-align: center;
   }
-
   .hero-text-div h1 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
+  .hero-image {
+    width: 200px;
+  }
+  .hero-text-div h6 {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .hero-btn {
+    font-size: 15px;
+    padding: 8px 18px;
+  }
+}
 
+/* 📲 Tablet / iPad (768px–1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-img {
+    height: 100vh;
+  }
+  .hero-upr-container {
+    grid-template-columns: 1fr 1fr; /* 2-column layout but more compact */
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  .hero-text-div h1 {
+    font-size: 3rem;
+  }
+  .hero-text-div h6 {
+    font-size: 1rem;
+  }
   .hero-btn {
     font-size: 16px;
-    padding: 8px 20px;
+    padding: 9px 22px;
   }
 }

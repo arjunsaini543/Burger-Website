@@ -10,7 +10,7 @@ const Hero = () => {
             <div className="hero-img-div">
               <img
                 className="hero-image"
-                style={{ width: "450px" }}
+                // style={{ width: "450px" }}
                 src="../src/assets/hero-2.png"
                 alt=""
               />
